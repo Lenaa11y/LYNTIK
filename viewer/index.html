@@ -347,17 +347,17 @@ svg { display: block; }
 /* ================= TARGET MARKERS ================= */
 .target-div { background: none !important; border: 0 !important; }
 .region-border { filter: drop-shadow(0 0 2px rgba(0, 0, 0, 0.9)); }
-.target-wrapper { position: relative; width: 30px; height: 30px; display: flex; align-items: center; justify-content: center; }
+.target-wrapper { position: relative; width: 38px; height: 38px; display: flex; align-items: center; justify-content: center; }
 .target-img {
-    width: 24px; height: 24px; object-fit: contain; display: block;
+    width: 32px; height: 32px; object-fit: contain; display: block;
     transform-origin: 50% 50%;
-    filter: drop-shadow(0 0 2px rgba(0,0,0,0.95)) drop-shadow(0 1px 2px rgba(0,0,0,0.8));
+    filter: contrast(1.28) saturate(1.22) drop-shadow(0 0 3px rgba(0,0,0,1)) drop-shadow(0 2px 3px rgba(0,0,0,0.95));
     pointer-events: none; user-select: none; -webkit-user-drag: none;
 }
 .target-wrapper.santa .target-img { width: 56px; height: auto; }
 .target-icon {
-    width: 21px; height: 21px; transform-origin: 50% 50%;
-    filter: drop-shadow(0 0 2px rgba(0,0,0,0.95));
+    width: 28px; height: 28px; transform-origin: 50% 50%;
+    filter: contrast(1.25) saturate(1.15) drop-shadow(0 0 3px rgba(0,0,0,1));
     pointer-events: none;
 }
 /* «кружляє»: крупные вращающиеся пунктирные кольца */
@@ -379,7 +379,7 @@ svg { display: block; }
     to { transform: rotate(360deg); }
 }
 .target-label {
-    position: absolute; top: 28px; left: 50%; transform: translateX(-50%);
+    position: absolute; top: 36px; left: 50%; transform: translateX(-50%);
     display: flex; align-items: center; gap: 4px;
     background: rgba(8, 9, 13, 0.92); border: 1px solid rgba(255, 255, 255, 0.14);
     color: #fff; font-size: 10px; font-weight: 700; padding: 2px 6px; border-radius: 6px;
